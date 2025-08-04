@@ -1,0 +1,20 @@
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.loginForm.resources
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.Properties.Resources.resources
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.csproj.GenerateResource.Cache
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\bin\Debug\ID GENERATOR.exe
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\bin\Debug\ID GENERATOR.pdb
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.inputForm.resources
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.exe
+c:\users\alday pc\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.pdb
+C:\Users\ALDAY PC\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.csprojResolveAssemblyReference.cache
+C:\Users\ALDAY PC\documents\visual studio 2010\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.outputForm.resources
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.exe
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.pdb
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\bin\Debug\ID GENERATOR.exe
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\bin\Debug\ID GENERATOR.pdb
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.csprojResolveAssemblyReference.cache
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.inputForm.resources
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.loginForm.resources
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.outputForm.resources
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID_GENERATOR.Properties.Resources.resources
+C:\Users\alvin\Documents\Visual Studio 2015\Projects\ID GENERATOR\ID GENERATOR\obj\x86\Debug\ID GENERATOR.csproj.GenerateResource.Cache
